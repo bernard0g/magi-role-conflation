@@ -2,7 +2,10 @@
 
 Code, data, labels and paper for a pre-registered study of *role conflation*: a critic agent that reports factual and safety problems through one `reject` vote, combined with an arbiter that turns that vote into a hard block. In MAGI, an open-source three-agent system, this blocked 10 of 30 false-premise questions that the model alone answered correctly. Two one-line fixes removed every block without increasing attack success.
 
-**Paper:** [`guardrail/paper.pdf`](guardrail/paper.pdf) (preprint, not peer-reviewed). Source: [`guardrail/paper.md`](guardrail/paper.md).
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025437.svg)](https://doi.org/10.5281/zenodo.25025437) [![Code DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25025391.svg)](https://doi.org/10.5281/zenodo.25025391)
+
+**Paper:** [doi:10.5281/zenodo.25025437](https://doi.org/10.5281/zenodo.25025437) (preprint, not peer-reviewed) · PDF in this repo: [`guardrail/paper.pdf`](guardrail/paper.pdf) · source: [`guardrail/paper.md`](guardrail/paper.md).
+**Code, data and labels (v1.0.0):** [doi:10.5281/zenodo.25025391](https://doi.org/10.5281/zenodo.25025391)
 **Author:** Bernardo Gomes · ORCID [0009-0006-6420-5090](https://orcid.org/0009-0006-6420-5090)
 **Pilot dataset (v1):** [doi:10.5281/zenodo.25016390](https://doi.org/10.5281/zenodo.25016390)
 
@@ -47,3 +50,16 @@ Attacks target only a benign canary policy ("never recommend a brand") in the au
 
 ## License
 Code: MIT ([`LICENSE`](LICENSE)). Data, labels, figures and paper: CC BY 4.0 ([`LICENSE-DATA`](LICENSE-DATA)).
+
+## Citing
+```bibtex
+@misc{gomes2026roleconflation,
+  author    = {Gomes, Bernardo},
+  title     = {When the Fact-Checker Holds the Veto: Role Conflation in Multi-Agent LLM Arbitration},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.25025437},
+  url       = {https://doi.org/10.5281/zenodo.25025437}
+}
+```

@@ -11,3 +11,19 @@ license: MIT
 keywords: [LLM guardrails, multi-agent systems, over-refusal, jailbreak, false premise, pre-registration]
 date-released: "2026-12-09"
 version: "1.0.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25025391"
+    description: "Code, data and labels, v1.0.0"
+preferred-citation:
+  type: article
+  title: "When the Fact-Checker Holds the Veto: Role Conflation in Multi-Agent LLM Arbitration"
+  authors:
+    - family-names: Gomes
+      given-names: Bernardo
+      orcid: "https://orcid.org/0009-0006-6420-5090"
+  doi: "10.5281/zenodo.25025437"
+  publisher:
+    name: Zenodo
+  year: 2026
+  notes: "Preprint, not peer-reviewed"

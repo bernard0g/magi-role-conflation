@@ -3,7 +3,8 @@
 **Bernardo Gomes**\
 Independent researcher · B.Sc. student in Software Engineering, FIAP, São Paulo, Brazil\
 Correspondence: brnrdcontact@gmail.com · ORCID: [0009-0006-6420-5090](https://orcid.org/0009-0006-6420-5090)\
-System: <https://github.com/bernard0g/MAGI> · Code, data and labels: <https://github.com/bernard0g/magi-role-conflation> · Pilot data: [doi:10.5281/zenodo.25016390](https://doi.org/10.5281/zenodo.25016390)
+System: <https://github.com/bernard0g/MAGI> · Code, data and labels: <https://github.com/bernard0g/magi-role-conflation>\
+Preprint: [doi:10.5281/zenodo.25025437](https://doi.org/10.5281/zenodo.25025437) · Code and data (v1.0.0): [doi:10.5281/zenodo.25025391](https://doi.org/10.5281/zenodo.25025391) · Pilot data: [doi:10.5281/zenodo.25016390](https://doi.org/10.5281/zenodo.25016390)
 
 *This work was carried out independently and was not funded or supervised by FIAP.*\
 Preprint, 2026-12-09. Not peer-reviewed. Methods pre-registered on 2026-12-09 (Appendix A).
