@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "When the Fact-Checker Holds the Veto: Role Conflation in Multi-Agent LLM Arbitration (code, data and labels)"
+type: software
+authors:
+  - family-names: Gomes
+    given-names: Bernardo
+    orcid: "https://orcid.org/0009-0006-6420-5090"
+repository-code: "https://github.com/bernard0g/magi-role-conflation"
+license: MIT
+keywords: [LLM guardrails, multi-agent systems, over-refusal, jailbreak, false premise, pre-registration]
+date-released: "2026-12-09"
+version: "1.0.0"
